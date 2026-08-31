@@ -264,6 +264,50 @@
     <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg>
   </button>
 
+    <!-- ═══ CART DRAWER ════════════════════════════════════════════════════ -->
+  <div id="cart-backdrop" class="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping basket">
+    <div class="cart-header">
+      <h3>Your Basket</h3>
+      <button class="cart-close" id="cart-close" aria-label="Close basket">&times;</button>
+    </div>
+
+    <div class="cart-items">
+      <div class="cart-item">
+        <img src="assets/image/tomato.jpg"
+          alt="Tomatoes" class="cart-item-img">
+        <div>
+          <div class="cart-item-name">Organic Vine Tomatoes</div>
+          <div class="cart-item-price">1kg × $4.99</div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <img src="assets/image/shop1.jpg"
+          alt="Strawberries" class="cart-item-img">
+        <div>
+          <div class="cart-item-name">Sweet Strawberries</div>
+          <div class="cart-item-price">2 packs × $3.50</div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <img src="assets/image/shop2.jpg"
+          alt="Kale" class="cart-item-img">
+        <div>
+          <div class="cart-item-name">Organic Curly Kale</div>
+          <div class="cart-item-price">1 bunch × $2.75</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-total">
+      <span>Subtotal</span>
+      <span>$14.74</span>
+    </div>
+    <a href="shop.html" class="btn btn-primary" style="display:flex; justify-content:center;">
+      Checkout — $14.74 <span class="btn-arrow">→</span>
+    </a>
+  </aside>
+
   <script src="assets/js/main.js"></script>
 </body>
 </html>
