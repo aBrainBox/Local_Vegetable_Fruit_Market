@@ -100,6 +100,28 @@
     }
   });
 
+  // Desktop Dropdown
+  const dropdownToggleLinks = $$('.nav-item-dropdown > a');
+  dropdownToggleLinks.forEach(link => {
+    on(link, 'click', (e) => {
+      if (window.innerWidth > 1024) {
+        e.preventDefault();
+        link.parentElement.classList.toggle('show-dropdown');
+      }
+    });
+  });
+
+  // Close dropdown when clicking outside
+  on(document, 'click', (e) => {
+    if (window.innerWidth > 1024) {
+      $$('.nav-item-dropdown.show-dropdown').forEach(dropdown => {
+        if (!dropdown.contains(e.target)) {
+          dropdown.classList.remove('show-dropdown');
+        }
+      });
+    }
+  });
+
   // ─── Scroll Reveal System ─────────────────────────────────────────────
   function handleScrollReveals() {
     const vhTrigger = window.innerHeight * 0.88;
@@ -221,13 +243,13 @@
   // ─── Cart Drawer ──────────────────────────────────────────────────────
   const cartDrawer = $('#cart-drawer');
   const cartBackdrop = $('#cart-backdrop');
-  const cartToggleBtn = $('#cart-toggle');
+  const cartToggleBtns = $$('.cart-toggle-btn');
   const cartCloseBtn = $('#cart-close');
 
   function openCart() { cartDrawer?.classList.add('active'); cartBackdrop?.classList.add('active'); }
   function closeCart() { cartDrawer?.classList.remove('active'); cartBackdrop?.classList.remove('active'); }
 
-  on(cartToggleBtn, 'click', (e) => { e.preventDefault(); openCart(); });
+  cartToggleBtns.forEach(btn => on(btn, 'click', (e) => { e.preventDefault(); openCart(); }));
   on(cartCloseBtn, 'click', closeCart);
   on(cartBackdrop, 'click', closeCart);
 
