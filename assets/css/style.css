@@ -286,6 +286,23 @@ img {
   box-shadow: 0 25px 60px rgba(63, 141, 60, .25);
 }
 
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--text-primary);
+  box-shadow: 0 10px 20px rgba(244, 166, 42, .2);
+}
+
+.btn-secondary:hover {
+  background: #E09825;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(244, 166, 42, .3);
+}
+
+.btn-sm {
+  padding: 10px 24px;
+  font-size: 13px;
+}
+
 .btn-outline {
   background: transparent;
   border-color: var(--border);
@@ -1290,7 +1307,8 @@ body.nav-open {
 
 .ef-badge {
   display: inline-block;
-  background: rgba(63, 141, 60, .1);
+  background: transparent;
+  border: 1px solid var(--color-primary);
   color: var(--color-primary);
   font-family: var(--font-ui);
   font-size: 10px;
@@ -1618,6 +1636,10 @@ body.nav-open {
   text-transform: uppercase;
   color: var(--color-accent);
   margin-bottom: 16px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(108, 155, 90, .1);
+  display: inline-block;
 }
 
 .farm-panel h3 {
@@ -2118,14 +2140,23 @@ body.nav-open {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, .07);
-  border: 1px solid rgba(255, 255, 255, .1);
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: rgba(255, 255, 255, .6);
+  color: var(--text-primary);
   transition: var(--trans-fast);
   text-decoration: none;
+}
+
+.footer-social-link[aria-label="Instagram"],
+.social-link[aria-label="Instagram"],
+.footer-social-link[aria-label="YouTube"],
+.social-link[aria-label="YouTube"] {
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(255, 255, 255, .1);
+  color: rgba(255, 255, 255, .6);
 }
 
 .footer-social-link svg,
@@ -2139,6 +2170,20 @@ body.nav-open {
 .social-link:hover {
   background: var(--color-primary);
   border-color: var(--color-primary);
+  color: #fff;
+}
+
+.footer-social-link[aria-label="Instagram"]:hover,
+.social-link[aria-label="Instagram"]:hover {
+  background: #E1306C;
+  border-color: #E1306C;
+  color: #fff;
+}
+
+.footer-social-link[aria-label="YouTube"]:hover,
+.social-link[aria-label="YouTube"]:hover {
+  background: #FF0000;
+  border-color: #FF0000;
   color: #fff;
 }
 
